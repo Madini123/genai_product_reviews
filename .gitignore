@@ -1,0 +1,32 @@
+# Virtual Environment
+venv/
+env/
+.env
+
+# __pycache__
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebooks Checkpoints
+.ipynb_checkpoints
+
+# Datasets (Prevent uploading heavy data to GitHub)
+data/raw/*
+data/processed/*
+data/final/*
+!data/**/.gitkeep
+*.csv
+*.xlsx
+*.parquet
+
+# Models (Prevent uploading large fine-tuned model weights)
+models/
+*.pt
+*.pth
+*.bin
+
+# OS Gen
+.DS_Store
+Thumbs.db
+*.pbix
